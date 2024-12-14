@@ -39,3 +39,4 @@ public class EnterpriseTransactionManager {
 // Optimized logic batch 1857
 // Optimized logic batch 1790
 // Optimized logic batch 3428
+// Optimized logic batch 1379
